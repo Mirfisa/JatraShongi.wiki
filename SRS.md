@@ -24,7 +24,7 @@ To solve this problem, we are developing **“JatraShongi”**, a web-based appl
 
 ### 1.1 Purpose
 
-The purpose of this project is to develop a user-friendly, informative, and reliable bus route assistance web application named **“JatriShongi”**. It will allow users to:
+The purpose of this project is to develop a user-friendly, informative, and reliable bus route assistance web application named **“JatraShongi”**. It will allow users to:
 
 - Search for bus routes from one point to another within Dhaka.  
 - View fares for all stops to avoid scams or fare disputes.  
@@ -40,7 +40,7 @@ This project aims to make public transportation easier, safer, and more transpar
 ### 1.2 Intended Audience
 
 **Developers:**  
-Developers can use this document to understand the functional and non-functional requirements of JatriShongi, the system structure, and the technologies to be used for implementation.
+Developers can use this document to understand the functional and non-functional requirements of JatraShongi, the system structure, and the technologies to be used for implementation.
 
 **Project Testers:**  
 Testers can use this SRS to verify that the application’s features meet the specified requirements, such as correct route search, fare accuracy, and emergency functionalities.
@@ -49,7 +49,7 @@ Testers can use this SRS to verify that the application’s features meet the sp
 Authorities and stakeholders can use this document to analyze how the system can help improve passenger satisfaction and reduce miscommunication in fare and route systems.
 
 **Marketing Team:**  
-Marketing personnel can refer to this document to identify key features and user benefits for promoting the JatriShongi application to the target audience.
+Marketing personnel can refer to this document to identify key features and user benefits for promoting the JatraShongi application to the target audience.
 
 ---
 
@@ -71,7 +71,7 @@ To manage and update bus route and fare information, respond to passenger report
 
 ### 1.4 Product Scope
 
-The **JatriShongi** application will be a web-based platform (accessible via browsers and mobile devices) built using **ReactJS**, **HTML**, **CSS (Tailwind)**, and **JavaScript**. It aims to provide users with a smooth, interactive interface to find public bus information in Dhaka.
+The **JatraShongi** application will be a web-based platform (accessible via browsers and mobile devices) built using **ReactJS**, **HTML**, **CSS (Tailwind)**, and **JavaScript**. It aims to provide users with a smooth, interactive interface to find public bus information in Dhaka.
 
 #### Key Benefits:
 - Users can easily find buses from their location to any destination inside Dhaka.  
@@ -287,7 +287,7 @@ The system is designed to run smoothly across all modern devices and browsers. I
     **Confirmation:**  
     - System displays important emergency contacts including:  
       - National Emergency Service (999)  
-      - Fire Service and Civil Defence  
+      - Fire Service and Civil Defense  
       - Nearest bus company hotline  
     - Contacts are one-tap callable from the interface.  
 
