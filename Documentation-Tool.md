@@ -22,14 +22,16 @@ comments (/** ... */) to build a navigable, cross-referenced documentation site.
 
 ### 1. Instruction video on how to use typedoc:
 Here’s a link that shows how to install and use typedoc:  
-**TypeDoc Crash Course - TypeScript Documentation Generator**
+TypeDoc Crash Course - TypeScript Documentation Generator 
+https://www.youtube.com/watch?v=yOBG_56S7So&t=802s
 
 ---
 
 ### 2. How to install TypeDoc?
 You can add TypeDoc to your project using npm (Node Package Manager). i.e. node.js. If you  
 don’t have it installed follow this tutorial.  
-**How to Install Node.js on Windows 11 | Amit Thinks | Updated 2025**
+[**How to Install Node.js on Windows 11 | Amit Thinks | Updated 2025**]
+(https://www.youtube.com/watch?v=lt5D2EWZMN0)
 
 Then in the terminal paste the below code.  
 ```bash
