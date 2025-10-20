@@ -18,7 +18,7 @@ Bibak Saha (2232957642)
 ## Introduction
 
 At present, the transportation system in Dhaka city is extremely busy and often confusing for daily commuters. People frequently struggle to find accurate information about bus routes, fares, and travel times, which leads to wasted time, inconvenience, and sometimes getting overcharged. There is no centralized and reliable digital platform to help passengers plan their trips efficiently.  
-To solve this problem, we are developing **“JatriShongi”**, a web-based application that allows users to find the most suitable bus routes within Dhaka city. The system will display bus routes between any two locations, including fare information, estimated time, and shortest path options. It will also include Bangla language support, bus rating features, and an emergency contact system for added safety.
+To solve this problem, we are developing **“JatraShongi”**, a web-based application that allows users to find the most suitable bus routes within Dhaka city. The system will display bus routes between any two locations, including fare information, estimated time, and shortest path options. It will also include Bangla language support, bus rating features, and an emergency contact system for added safety.
 
 ---
 
